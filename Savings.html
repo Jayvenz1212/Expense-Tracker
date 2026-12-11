@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JayTracks - Savings</title>
+    <link rel="stylesheet" href="Savings.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>🟢 JayTracks</h2>
+        <p class="subtitle">Personal Tracker</p>
+
+        <h5>OVERVIEW</h5>
+
+        <a href="Dashboard.html">▦ Dashboard</a>
+        <a href="Income.html">＋ Income</a>
+        <a href="Expenses.html">◫ Expenses</a>
+        <a href="BudgetPlanner.html">▤ Budget Planner</a>
+        <a href="Savings.html" class="active">◎ Savings</a>
+        <a href="Reports.html">▧ Reports</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <header>
+            <h1>My Savings</h1>
+            <p>Set your goals and track how much you save.</p>
+        </header>
+
+        <!-- SUMMARY -->
+        <div class="savings-summary">
+
+            <div class="card highlight">
+                <p>Total Savings</p>
+                <h2 id="totalSaved">₱0.00</h2>
+                <small>Your accumulated savings</small>
+            </div>
+
+            <div class="card">
+                <p>Total Target</p>
+                <h2 id="totalTarget">₱0.00</h2>
+                <small>Your combined savings goals</small>
+            </div>
+
+            <div class="card">
+                <p>Active Goals</p>
+                <h2 id="goalCount">0</h2>
+                <small>Your current savings goals</small>
+            </div>
+
+        </div>
+
+        <!-- DAILY SAVINGS -->
+        <div class="panel">
+
+            <h3>Record Daily Savings</h3>
+            <p class="description">
+                Enter how much money you saved today.
+            </p>
+
+            <form id="dailySavingsForm">
+
+                <label for="dailyAmount">Amount Saved (₱)</label>
+                <input
+                    type="number"
+                    id="dailyAmount"
+                    placeholder="Example: 100"
+                    min="0.01"
+                    step="0.01"
+                    required>
+
+                <label for="savingDate">Date</label>
+                <input
+                    type="date"
+                    id="savingDate"
+                    required>
+
+                <button type="submit">+ Record Savings</button>
+
+            </form>
+
+        </div>
+
+        <!-- DAILY SAVINGS HISTORY -->
+        <div class="panel">
+
+            <h3>Daily Savings History</h3>
+            <p class="description">View your recorded savings.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Amount Saved</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dailySavingsList">
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+        <!-- ADD SAVINGS GOAL -->
+        <div class="panel">
+
+            <h3>Create Savings Goal</h3>
+            <p class="description">
+                What are you saving money for?
+            </p>
+
+            <form id="savingsForm">
+
+                <label for="goalName">Goal Name</label>
+                <input
+                    type="text"
+                    id="goalName"
+                    placeholder="Example: New Laptop"
+                    required>
+
+                <label for="goalTarget">Target Amount (₱)</label>
+                <input
+                    type="number"
+                    id="goalTarget"
+                    placeholder="Example: 25000"
+                    min="0.01"
+                    step="0.01"
+                    required>
+
+                <button type="submit">+ Create Savings Goal</button>
+
+            </form>
+
+        </div>
+
+        <!-- SAVINGS GOALS -->
+        <div class="panel">
+
+            <h3>My Savings Goals</h3>
+            <p class="description">
+                Monitor your progress and add money to your goals.
+            </p>
+
+            <div id="savingsList">
+                <p class="empty-message">No savings goals yet.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="Savings.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JayTracks Dashboard</title>
+    <link rel="stylesheet" href="Dashboard.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>🟢 JayTracks</h2>
+        <p class="subtitle">Personal Tracker</p>
+
+        <h5>OVERVIEW</h5>
+
+        <a href="Dashboard.html" class="active">▦ Dashboard</a>
+        <a href="Income.html">＋ Income</a>
+        <a href="Expenses.html">◫ Expenses</a>
+        <a href="BudgetPlanner.html">▤ Budget Planner</a>
+        <a href="Savings.html">◎ Savings</a>
+        <a href="Reports.html">▧ Reports</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <header>
+            <h2>Good morning!</h2>
+            <p>Welcome to your financial dashboard.</p>
+        </header>
+
+        <!-- SUMMARY CARDS -->
+        <div class="summary">
+
+            <div class="card highlight">
+                <p>Total Balance</p>
+                <h2 id="totalBalance">₱0.00</h2>
+                <small>Available balance</small>
+            </div>
+
+            <div class="card">
+                <p>Daily Income</p>
+                <h2 id="dailyIncome">₱0.00</h2>
+                <small>Today's income</small>
+            </div>
+
+            <div class="card">
+                <p>Weekly Income</p>
+                <h2 id="weeklyIncome">₱0.00</h2>
+                <small>This week's income</small>
+            </div>
+
+            <div class="card">
+                <p>Monthly Income</p>
+                <h2 id="monthlyIncome">₱0.00</h2>
+                <small>This month's income</small>
+            </div>
+
+            <div class="card">
+                <p>Total Expenses</p>
+                <h2 id="totalExpenses">₱0.00</h2>
+                <small>Total money spent</small>
+            </div>
+
+            <div class="card">
+                <p>Savings Rate</p>
+                <h2 id="savingsRate">0%</h2>
+                <small>Income saved</small>
+            </div>
+
+        </div>
+
+        <!-- RECENT TRANSACTIONS -->
+        <div class="panel">
+            <h3>Recent Transactions</h3>
+
+            <div id="transactionList">
+                <p>No transactions yet.</p>
+            </div>
+        </div>
+
+        <!-- DAILY SAVINGS -->
+        <div class="panel">
+            <h3>My Daily Savings</h3>
+            <p class="description">
+                Track how much money you have saved every day.
+            </p>
+
+            <div class="daily-savings-total">
+                <small>Total Money Saved</small>
+                <h2 id="dashboardDailyTotal">₱0.00</h2>
+            </div>
+
+            <h4 class="history-title">Recent Savings History</h4>
+
+            <div id="dashboardDailyList">
+                <p>No savings recorded yet.</p>
+            </div>
+        </div>
+
+        <!-- SAVINGS GOALS -->
+        <div class="panel">
+            <h3>Savings Progress</h3>
+            <p class="description">
+                Track your goals and see how much more you need.
+            </p>
+
+            <div class="savings-overview">
+
+                <div>
+                    <small>Total Saved for Goals</small>
+                    <h2 id="dashboardTotalSaved">₱0.00</h2>
+                </div>
+
+                <div>
+                    <small>Remaining to Reach Goals</small>
+                    <h2 id="dashboardRemaining">₱0.00</h2>
+                </div>
+
+            </div>
+
+            <div id="dashboardSavingsList">
+                <p>No savings goals yet.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="Dashboard.js"></script>
+
+</body>
+</html>
