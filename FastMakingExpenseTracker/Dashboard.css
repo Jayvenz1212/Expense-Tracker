@@ -1,0 +1,314 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    background: #080811;
+    color: #F5F5F5;
+    font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 230px;
+    min-height: 100vh;
+    background: #0E0E1B;
+    padding: 25px 18px;
+    border-right: 1px solid #242438;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #88889B;
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.sidebar h5 {
+    color: #77778B;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.sidebar a {
+    display: block;
+    color: #A1A1B5;
+    text-decoration: none;
+    padding: 13px;
+    margin-bottom: 8px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.sidebar a:hover {
+    background: #1B1B30;
+    color: white;
+}
+
+.sidebar a.active {
+    background: #10352F;
+    color: #10D6A0;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header p {
+    color: #88889B;
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+/* SUMMARY CARDS */
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #141425;
+    padding: 22px;
+    border: 1px solid #25253B;
+    border-radius: 12px;
+    min-width: 0;
+}
+
+.card p {
+    color: #9292A7;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+.card small {
+    color: #10B981;
+    font-size: 11px;
+}
+
+.card.highlight {
+    background: #00D6A0;
+    color: #061B16;
+}
+
+.card.highlight p,
+.card.highlight small {
+    color: #064E3B;
+}
+
+/* PANELS */
+
+.panel {
+    background: #141425;
+    border: 1px solid #25253B;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+}
+
+.panel h3 {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.description {
+    color: #88889B;
+    font-size: 12px;
+    margin: 8px 0 20px;
+}
+
+/* TRANSACTIONS */
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #25253B;
+    font-size: 13px;
+}
+
+.transaction small {
+    color: #88889B;
+    font-size: 11px;
+}
+
+.income {
+    color: #10B981;
+}
+
+.expense {
+    color: #F43F5E;
+}
+
+/* DAILY SAVINGS */
+
+.daily-savings-total {
+    background: #0E0E1B;
+    border: 1px solid #25253B;
+    border-left: 4px solid #10B981;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.daily-savings-total small {
+    color: #88889B;
+    font-size: 12px;
+}
+
+.daily-savings-total h2 {
+    color: #10B981;
+    font-size: 26px;
+    margin-top: 10px;
+}
+
+.history-title {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.daily-saving-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #25253B;
+}
+
+.daily-saving-item small {
+    display: block;
+    color: #88889B;
+    margin-top: 5px;
+    font-size: 11px;
+}
+
+.daily-saving-amount {
+    color: #10B981;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* SAVINGS GOALS */
+
+.savings-overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.savings-overview > div {
+    background: #0E0E1B;
+    padding: 18px;
+    border: 1px solid #25253B;
+    border-radius: 10px;
+}
+
+.savings-overview small {
+    color: #88889B;
+    font-size: 12px;
+}
+
+.savings-overview h2 {
+    color: #10B981;
+    margin-top: 10px;
+    font-size: 22px;
+}
+
+.dashboard-goal {
+    margin-top: 22px;
+}
+
+.dashboard-goal-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.dashboard-goal-info span:last-child {
+    color: #10B981;
+    text-align: right;
+}
+
+.dashboard-goal-progress {
+    width: 100%;
+    height: 9px;
+    background: #29293E;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.dashboard-goal-progress div {
+    height: 100%;
+    background: #10B981;
+    border-radius: 10px;
+}
+
+.dashboard-goal small {
+    display: block;
+    color: #88889B;
+    margin-top: 8px;
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .summary {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .savings-overview {
+        grid-template-columns: 1fr;
+    }
+}
